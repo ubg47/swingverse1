@@ -9,6 +9,14 @@
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="stylesheet" href="./src/screen.css">
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://esm.sh/three",
+    "three/addons/": "https://esm.sh/three/examples/jsm/"
+  }
+}
+</script>
 </head>
 <body>
 <canvas id="scene" aria-label="Move with WASD, hold Shift to sprint, press Space to jump, hold E to swing, and press Escape for all controls."></canvas>
