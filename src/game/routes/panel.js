@@ -2,7 +2,10 @@
 // still frame of the finish, and work by mouse, touch, keyboard and gamepad.
 // A finished run goes on the board by itself under the player's name; the
 // card gives the time, the rank and the name, which can be changed in place.
-import './race.css'
+const raceStyles = document.createElement('link');
+raceStyles.rel = 'stylesheet';
+raceStyles.href = new URL('./race.css', import.meta.url).href;
+document.head.appendChild(raceStyles);
 import { icon, stubMarkup } from '../input/ink.js'
 import { fill } from '../input/stub.js'
 import { course } from './chosen.js'
