@@ -1,5 +1,5 @@
-@import '@fontsource/barlow/latin-500.css';
-@import '@fontsource/barlow-condensed/latin-800-italic.css';
+@import 'latin-500.css';
+@import 'latin-800-italic.css';
 
 /* The play screen has four zones, each with one job, on every device:
    top left where you are (the map, with the race clock on it and the radio
