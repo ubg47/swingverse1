@@ -1,4 +1,4 @@
-@import '@fontsource/barlow-condensed/latin-800-italic.css';
+@import 'latin-800-italic.css';
 /* The play screen's shared measures (game/input/controls.css): the edges
    every corner keeps to, and the corner map's size, which the clock and the
    radio under it follow. */
