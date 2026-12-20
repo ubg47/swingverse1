@@ -1,4 +1,5 @@
 // The picture a player shares: the finish frame, the time and where to play.
+const __SITE__ = 'https://ubg47.github.io/swingverse1/';
 import { course } from './chosen.js'
 import { time } from './hud.js'
 import { cityName } from '../../map.js'
