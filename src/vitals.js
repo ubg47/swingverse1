@@ -2,6 +2,7 @@
 // reaches and any failure as a tally: no session, browser or network ID, no
 // user agent, only a coarse device class and GPU family; and from an iPhone
 // or iPad, which of Apple's screens it has and which Safari (below).
+const __PLAY_ORIGIN__ = 'https://ubg47.github.io';
 import {mapName} from './map.js'
 import {life,beat,helds,bandOf} from './alive.js'
 import {CLASSES} from './budget.js'
