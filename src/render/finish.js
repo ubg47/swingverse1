@@ -1,7 +1,9 @@
 import * as T from 'three'
-import frag from './finish.frag?raw'
-import dust from './dust.frag?raw'
-import wet from './puddles.frag?raw'
+const [dust, puddles, finish] = await Promise.all([
+    fetch(new URL('./dust.frag', import.meta.url)).then(r => r.text()),
+    fetch(new URL('./puddles.frag', import.meta.url)).then(r => r.text()),
+    fetch(new URL('./finish.frag', import.meta.url)).then(r => r.text())
+]);
 import {gesture} from './gesture.js'
 import {contactInk,wallShade} from './touch.js'
 import {shadowCode} from './shadows.js'
