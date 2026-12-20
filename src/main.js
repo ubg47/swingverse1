@@ -1,3 +1,4 @@
+const __CAPTURE__ = false;
 import { Texture } from 'three'
 import {load,person} from './load.js'
 import {makeStage,makeRenderer} from './render/index.js'
