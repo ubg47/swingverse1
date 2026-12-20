@@ -5,7 +5,10 @@
 // the board's own, tidied as it is typed, and a name the board will not
 // take is refused in the board's words. A player with no name yet is given
 // one to start from.
-import './username.css'
+const usernameStyles = document.createElement('link');
+usernameStyles.rel = 'stylesheet';
+usernameStyles.href = new URL('./username.css', import.meta.url).href;
+document.head.appendChild(usernameStyles);
 import { check, reasons, suggest, longest } from './names.js'
 import { typing, tidied, refusal, spun } from './entry.js'
 
