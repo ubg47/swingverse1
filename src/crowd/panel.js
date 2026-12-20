@@ -5,7 +5,10 @@
 // this player's own room from the crowd each second. A Join moves the
 // player to that room without leaving the city; an invite shares a link
 // to their room, or copies it where the page cannot share.
-import './panel.css'
+const panelStyles = document.createElement('link');
+panelStyles.rel = 'stylesheet';
+panelStyles.href = new URL('./panel.css', import.meta.url).href;
+document.head.appendChild(panelStyles);
 import {card} from './card.js'
 import {inviteLink} from './rooms.js'
 
