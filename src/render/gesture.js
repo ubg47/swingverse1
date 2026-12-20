@@ -1,5 +1,7 @@
 import * as T from 'three'
-import pigment from './gesture.frag?raw'
+const pigment = await fetch(
+    new URL('./gesture.frag', import.meta.url)
+).then(r => r.text());
 
 const prop=value=>({value})
 const {smoothstep,clamp}=T.MathUtils
