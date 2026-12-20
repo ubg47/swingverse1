@@ -5,7 +5,10 @@
 // locked set shows its lock and what it asks for. Rope color: one swatch
 // a color. Choosing applies at once, on the figure behind the card, which
 // stays in view.
-import './outfits.css'
+const outfitsStyles = document.createElement('link');
+outfitsStyles.rel = 'stylesheet';
+outfitsStyles.href = new URL('./outfits.css', import.meta.url).href;
+document.head.appendChild(outfitsStyles);
 import { css } from '../../player/wardrobe.js'
 
 const glyph = path => '<svg aria-hidden="true" viewBox="0 0 24 24">'+path+'</svg>'
