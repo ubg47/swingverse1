@@ -10,7 +10,10 @@
 // scaled. Close in, where the plan would blur, the buildings in sight are
 // drawn as outlines instead, a few hundred metres of the city at a time.
 // It draws only while it is open and something changed.
-import './atlas.css'
+const atlasStyles = document.createElement('link');
+atlasStyles.rel = 'stylesheet';
+atlasStyles.href = new URL('./atlas.css', import.meta.url).href;
+document.head.appendChild(atlasStyles);
 import { band, colours } from './minimap.js'
 import { project, unproject, matrix, fit, keep, zoom, pan, named, place, ranks, measureBar, runs, onward, squares, CELL, mapKey, goWords, howWords } from './plot.js'
 import { mapName, cityName } from '../../map.js'
