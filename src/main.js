@@ -1,4 +1,4 @@
-import { Texture } from 'https://esm.sh/three';
+import { Texture } from 'three';
 import {load,person} from './load.js'
 import {makeStage,makeRenderer} from './render/index.js'
 import {openContext,stillborn} from './render/open.js'
