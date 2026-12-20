@@ -1,5 +1,12 @@
-import './controls.css'
-import './pages.css'
+const controlsStyles = document.createElement('link');
+controlsStyles.rel = 'stylesheet';
+controlsStyles.href = new URL('./controls.css', import.meta.url).href;
+document.head.appendChild(controlsStyles);
+
+const pagesStyles = document.createElement('link');
+pagesStyles.rel = 'stylesheet';
+pagesStyles.href = new URL('./pages.css', import.meta.url).href;
+document.head.appendChild(pagesStyles);
 import { icon, ring } from './ink.js'
 import { fill } from './stub.js'
 import { markup as menuCard, key, SETTINGS, spoken, offered } from './menu.js'
