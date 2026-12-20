@@ -5,7 +5,10 @@
 // RenderBoy and the author. A dark ink band torn off the card along a line
 // of holes, the same parts in the same order wherever it shows, and never
 // on the play screen itself (stub.css).
-import './stub.css'
+const stubStyles = document.createElement('link');
+stubStyles.rel = 'stylesheet';
+stubStyles.href = new URL('./stub.css', import.meta.url).href;
+document.head.appendChild(stubStyles);
 import { stubMarkup } from './ink.js'
 import { form } from '../signup.js'
 
