@@ -4,9 +4,10 @@ import {aerial} from './aerial.js'
 import {shadowCode} from './shadows.js'
 import {paper} from './paper.js'
 import {frameBlock} from './frame.js'
-import vert from './wash.vert?raw'
-import frag from './wash.frag?raw'
-
+const [vert, frag] = await Promise.all([
+    fetch(new URL('./wash.vert', import.meta.url)).then(r => r.text()),
+    fetch(new URL('./wash.frag', import.meta.url)).then(r => r.text())
+]);
 export function paintStudio(ctx) {
   const u=ctx.u
   // A stage that already has the sheet (a worker's stand-in) keeps it.
